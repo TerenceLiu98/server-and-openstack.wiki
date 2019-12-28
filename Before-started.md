@@ -5,7 +5,7 @@ This is the Documents for UIC Bayes Cluster's user
 After using the KVM Private Clouds as the main system, I (Terence Liu) have found that our users (basically year four students using for their FYP) did not need a operating system, in the contrast, they need an environment to run their code. Therefore, I  thought it would be more efficient that if we could build a cluster for them. 
 This cluster is a HPC-like computing cluster, which contains a job scheduler, users management, and file system. We have 5 server and their model are the same: DELL EMC R740.
 
-> MC' is copyrighted by DELL Inc.
+> 'DELL' and 'DELL EMC'  is copyrighted by DELL Inc.
 
 Before using the Cluster, if you have no experience in performing calculations, we strongly recommend that you take a moment to read the contents of this manual. You don't have to read all of these in a short time, but you need to take a closer look at the quick start part. This is a simplified version of the workstation guide, which is very suitable for non-basic users.
 
